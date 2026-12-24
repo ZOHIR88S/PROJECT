@@ -1,0 +1,4 @@
+{"rules":{
+  "names":{".read":true,"$id":{".write":"!data.exists()"}},
+  "scores":{".read":true,"$id":{".write":"!data.exists() && root.child('names').child($id).exists()"}}
+}}
